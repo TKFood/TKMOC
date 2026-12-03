@@ -424,11 +424,11 @@ namespace TKMOC
                            WITH TEMP AS (
                             SELECT 
                                 MD.MD002 AS [線別],
-                                TA.TA006 AS [品號],
+                                TA.TA006 AS [品號], 
                                 TA.TA034 AS [品名],
                                 MB.MB003 AS [規格],
                                 TA.TA001 AS [製令單別],
-                                TA.TA002 AS [製令單號],
+                                TA.TA002 AS [製令單號], 
                                 TA.TA007 AS [生產單位],
                                 TA.TA015 AS [預計產量],
                                 TA.TA017 AS [生產量],
