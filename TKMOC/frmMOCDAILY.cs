@@ -422,7 +422,7 @@ namespace TKMOC
 
             SB.AppendFormat(@"
                            WITH TEMP AS (
-                            SELECT 
+                            SELECT  
                                 MD.MD002 AS [線別],
                                 TA.TA006 AS [品號], 
                                 TA.TA034 AS [品名],
